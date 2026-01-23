@@ -7,13 +7,14 @@
         <methods>
           <include name="tearDown"/>
           <include name="setup"/>
+          <include name="initWait"/>
+          <include name="specialCharacterCredentials"/>
           <include name="validLogin"/>
-          <include name="specialCharacterEmailPassword"/>
-          <include name="multipleRandomInvalidPasswords"/>
-          <include name="blankEmailPassword_CheckedCheckbox"/>
-          <include name="loginLogout_300Iterations"/>
-          <include name="resetToLoginPage"/>
-          <include name="invalidEmailInvalidPassword"/>
+          <include name="invalidCredentials"/>
+          <include name="blankCredentials"/>
+          <include name="numericEmailCredentials"/>
+          <include name="randomInvalidPasswords"/>
+          <include name="verifyLoginPageUI"/>
         </methods>
       </class> <!-- com.smstestpages.LoginPageTest -->
     </classes>

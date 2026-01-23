@@ -1,37 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="7" passed="1" failed="1" skipped="5">
+<testng-results ignored="0" total="8" passed="1" failed="7" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-24T00:26:07 IST" name="SMS Login Automation Suite" finished-at="2026-01-24T00:26:16 IST" duration-ms="9046">
+  <suite started-at="2026-01-24T01:52:17 IST" name="SMS Login Automation Suite" finished-at="2026-01-24T01:52:30 IST" duration-ms="12872">
     <groups>
-      <group name="security">
-        <method signature="LoginPageTest.invalidEmailInvalidPassword()[pri:2, instance:com.smstestpages.LoginPageTest@38102d01]" name="invalidEmailInvalidPassword" class="com.smstestpages.LoginPageTest"/>
-        <method signature="LoginPageTest.specialCharacterEmailPassword()[pri:3, instance:com.smstestpages.LoginPageTest@38102d01]" name="specialCharacterEmailPassword" class="com.smstestpages.LoginPageTest"/>
-        <method signature="LoginPageTest.multipleRandomInvalidPasswords()[pri:4, instance:com.smstestpages.LoginPageTest@38102d01]" name="multipleRandomInvalidPasswords" class="com.smstestpages.LoginPageTest"/>
-      </group> <!-- security -->
       <group name="negative">
-        <method signature="LoginPageTest.blankEmailPassword_CheckedCheckbox()[pri:1, instance:com.smstestpages.LoginPageTest@38102d01]" name="blankEmailPassword_CheckedCheckbox" class="com.smstestpages.LoginPageTest"/>
-        <method signature="LoginPageTest.invalidEmailInvalidPassword()[pri:2, instance:com.smstestpages.LoginPageTest@38102d01]" name="invalidEmailInvalidPassword" class="com.smstestpages.LoginPageTest"/>
+        <method signature="LoginPageTest.blankCredentials()[pri:2, instance:com.smstestpages.LoginPageTest@6aaceffd]" name="blankCredentials" class="com.smstestpages.LoginPageTest"/>
+        <method signature="LoginPageTest.invalidCredentials()[pri:3, instance:com.smstestpages.LoginPageTest@6aaceffd]" name="invalidCredentials" class="com.smstestpages.LoginPageTest"/>
+        <method signature="LoginPageTest.specialCharacterCredentials()[pri:4, instance:com.smstestpages.LoginPageTest@6aaceffd]" name="specialCharacterCredentials" class="com.smstestpages.LoginPageTest"/>
+        <method signature="LoginPageTest.numericEmailCredentials()[pri:5, instance:com.smstestpages.LoginPageTest@6aaceffd]" name="numericEmailCredentials" class="com.smstestpages.LoginPageTest"/>
+        <method signature="LoginPageTest.randomInvalidPasswords()[pri:6, instance:com.smstestpages.LoginPageTest@6aaceffd]" name="randomInvalidPasswords" class="com.smstestpages.LoginPageTest"/>
       </group> <!-- negative -->
-      <group name="load">
-        <method signature="LoginPageTest.multipleRandomInvalidPasswords()[pri:4, instance:com.smstestpages.LoginPageTest@38102d01]" name="multipleRandomInvalidPasswords" class="com.smstestpages.LoginPageTest"/>
-        <method signature="LoginPageTest.loginLogout_300Iterations()[pri:6, instance:com.smstestpages.LoginPageTest@38102d01]" name="loginLogout_300Iterations" class="com.smstestpages.LoginPageTest"/>
-      </group> <!-- load -->
+      <group name="ui">
+        <method signature="LoginPageTest.verifyLoginPageUI()[pri:1, instance:com.smstestpages.LoginPageTest@6aaceffd]" name="verifyLoginPageUI" class="com.smstestpages.LoginPageTest"/>
+      </group> <!-- ui -->
       <group name="positive">
-        <method signature="LoginPageTest.validLogin()[pri:5, instance:com.smstestpages.LoginPageTest@38102d01]" name="validLogin" class="com.smstestpages.LoginPageTest"/>
+        <method signature="LoginPageTest.validLogin()[pri:7, instance:com.smstestpages.LoginPageTest@6aaceffd]" name="validLogin" class="com.smstestpages.LoginPageTest"/>
       </group> <!-- positive -->
     </groups>
-    <test started-at="2026-01-24T00:26:07 IST" name="Login Tests" finished-at="2026-01-24T00:26:16 IST" duration-ms="9046">
+    <test started-at="2026-01-24T01:52:17 IST" name="Login Tests" finished-at="2026-01-24T01:52:30 IST" duration-ms="12872">
       <class name="com.smstestpages.LoginPageTest">
-        <test-method signature="blankEmailPassword_CheckedCheckbox()[pri:1, instance:com.smstestpages.LoginPageTest@38102d01]" started-at="2026-01-24T00:26:16 IST" name="blankEmailPassword_CheckedCheckbox" finished-at="2026-01-24T00:26:16 IST" duration-ms="3" status="FAIL">
+        <test-method is-config="true" signature="initWait()[pri:0, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="initWait" finished-at="2026-01-24T01:52:29 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initWait -->
+        <test-method signature="verifyLoginPageUI()[pri:1, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="verifyLoginPageUI" finished-at="2026-01-24T01:52:29 IST" duration-ms="2" status="FAIL">
           <exception class="java.lang.NullPointerException">
             <message>
               <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null]]>
             </message>
             <full-stacktrace>
               <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
-at com.smstestpages.LoginPageTest.clearAndType(LoginPageTest.java:200)
-at com.smstestpages.LoginPageTest.blankEmailPassword_CheckedCheckbox(LoginPageTest.java:37)
+at com.smstestpages.LoginPageTest.verifyLoginPageUI(LoginPageTest.java:45)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -63,24 +63,25 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </exception> <!-- java.lang.NullPointerException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- blankEmailPassword_CheckedCheckbox -->
-        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.smstestpages.LoginPageTest@38102d01]" started-at="2026-01-24T00:26:16 IST" name="resetToLoginPage" finished-at="2026-01-24T00:26:16 IST" duration-ms="1" status="FAIL">
+        </test-method> <!-- verifyLoginPageUI -->
+        <test-method signature="blankCredentials()[pri:2, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="blankCredentials" finished-at="2026-01-24T01:52:29 IST" duration-ms="6" status="FAIL">
           <exception class="java.lang.NullPointerException">
             <message>
-              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null]]>
+              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "driver" is null]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
-at com.smstestpages.LoginPageTest.resetToLoginPage(LoginPageTest.java:189)
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "driver" is null
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:190)
+at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:627)
+at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:624)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+at com.smstestpages.LoginPageTest.clearAndType(LoginPageTest.java:150)
+at com.smstestpages.LoginPageTest.blankCredentials(LoginPageTest.java:59)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
 at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
 at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
 at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
@@ -108,24 +109,29 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </exception> <!-- java.lang.NullPointerException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- resetToLoginPage -->
-        <test-method signature="invalidEmailInvalidPassword()[pri:2, instance:com.smstestpages.LoginPageTest@38102d01]" started-at="2026-01-24T00:26:16 IST" name="invalidEmailInvalidPassword" finished-at="2026-01-24T00:26:16 IST" duration-ms="0" status="SKIP">
+        </test-method> <!-- blankCredentials -->
+        <test-method is-config="true" signature="initWait()[pri:0, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="initWait" finished-at="2026-01-24T01:52:29 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initWait -->
+        <test-method signature="invalidCredentials()[pri:3, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="invalidCredentials" finished-at="2026-01-24T01:52:29 IST" duration-ms="2" status="FAIL">
           <exception class="java.lang.NullPointerException">
             <message>
-              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null]]>
+              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "driver" is null]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
-at com.smstestpages.LoginPageTest.resetToLoginPage(LoginPageTest.java:189)
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "driver" is null
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:190)
+at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:627)
+at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:624)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+at com.smstestpages.LoginPageTest.clearAndType(LoginPageTest.java:150)
+at com.smstestpages.LoginPageTest.invalidCredentials(LoginPageTest.java:70)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
 at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
 at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
 at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
@@ -153,28 +159,33 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </exception> <!-- java.lang.NullPointerException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- invalidEmailInvalidPassword -->
-        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.smstestpages.LoginPageTest@38102d01]" started-at="2026-01-24T00:26:16 IST" name="resetToLoginPage" finished-at="2026-01-24T00:26:16 IST" duration-ms="0" status="SKIP">
+        </test-method> <!-- invalidCredentials -->
+        <test-method is-config="true" signature="initWait()[pri:0, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="initWait" finished-at="2026-01-24T01:52:29 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- resetToLoginPage -->
-        <test-method signature="specialCharacterEmailPassword()[pri:3, instance:com.smstestpages.LoginPageTest@38102d01]" started-at="2026-01-24T00:26:16 IST" name="specialCharacterEmailPassword" finished-at="2026-01-24T00:26:16 IST" duration-ms="0" status="SKIP">
+        </test-method> <!-- initWait -->
+        <test-method is-config="true" signature="initWait()[pri:0, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="initWait" finished-at="2026-01-24T01:52:29 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initWait -->
+        <test-method signature="specialCharacterCredentials()[pri:4, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="specialCharacterCredentials" finished-at="2026-01-24T01:52:29 IST" duration-ms="1" status="FAIL">
           <exception class="java.lang.NullPointerException">
             <message>
-              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null]]>
+              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "driver" is null]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
-at com.smstestpages.LoginPageTest.resetToLoginPage(LoginPageTest.java:189)
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "driver" is null
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:190)
+at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:627)
+at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:624)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+at com.smstestpages.LoginPageTest.clearAndType(LoginPageTest.java:150)
+at com.smstestpages.LoginPageTest.specialCharacterCredentials(LoginPageTest.java:81)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
 at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
 at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
 at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
@@ -202,28 +213,29 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </exception> <!-- java.lang.NullPointerException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- specialCharacterEmailPassword -->
-        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.smstestpages.LoginPageTest@38102d01]" started-at="2026-01-24T00:26:16 IST" name="resetToLoginPage" finished-at="2026-01-24T00:26:16 IST" duration-ms="0" status="SKIP">
+        </test-method> <!-- specialCharacterCredentials -->
+        <test-method is-config="true" signature="initWait()[pri:0, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="initWait" finished-at="2026-01-24T01:52:29 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- resetToLoginPage -->
-        <test-method signature="multipleRandomInvalidPasswords()[pri:4, instance:com.smstestpages.LoginPageTest@38102d01]" started-at="2026-01-24T00:26:16 IST" name="multipleRandomInvalidPasswords" finished-at="2026-01-24T00:26:16 IST" duration-ms="0" status="SKIP">
+        </test-method> <!-- initWait -->
+        <test-method signature="numericEmailCredentials()[pri:5, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="numericEmailCredentials" finished-at="2026-01-24T01:52:29 IST" duration-ms="1" status="FAIL">
           <exception class="java.lang.NullPointerException">
             <message>
-              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null]]>
+              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "driver" is null]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
-at com.smstestpages.LoginPageTest.resetToLoginPage(LoginPageTest.java:189)
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "driver" is null
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:190)
+at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:627)
+at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:624)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+at com.smstestpages.LoginPageTest.clearAndType(LoginPageTest.java:150)
+at com.smstestpages.LoginPageTest.numericEmailCredentials(LoginPageTest.java:92)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
 at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
 at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
 at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
@@ -251,28 +263,75 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </exception> <!-- java.lang.NullPointerException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- multipleRandomInvalidPasswords -->
-        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.smstestpages.LoginPageTest@38102d01]" started-at="2026-01-24T00:26:16 IST" name="resetToLoginPage" finished-at="2026-01-24T00:26:16 IST" duration-ms="0" status="SKIP">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- resetToLoginPage -->
-        <test-method signature="validLogin()[pri:5, instance:com.smstestpages.LoginPageTest@38102d01]" started-at="2026-01-24T00:26:16 IST" name="validLogin" finished-at="2026-01-24T00:26:16 IST" duration-ms="0" status="SKIP">
+        </test-method> <!-- numericEmailCredentials -->
+        <test-method signature="randomInvalidPasswords()[pri:6, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="randomInvalidPasswords" finished-at="2026-01-24T01:52:29 IST" duration-ms="2" status="FAIL">
           <exception class="java.lang.NullPointerException">
             <message>
-              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null]]>
+              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "driver" is null]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
-at com.smstestpages.LoginPageTest.resetToLoginPage(LoginPageTest.java:189)
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "driver" is null
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:190)
+at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:627)
+at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:624)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+at com.smstestpages.LoginPageTest.clearAndType(LoginPageTest.java:150)
+at com.smstestpages.LoginPageTest.randomInvalidPasswords(LoginPageTest.java:107)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- randomInvalidPasswords -->
+        <test-method is-config="true" signature="initWait()[pri:0, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="initWait" finished-at="2026-01-24T01:52:29 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initWait -->
+        <test-method signature="validLogin()[pri:7, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="validLogin" finished-at="2026-01-24T01:52:29 IST" duration-ms="1" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "driver" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "driver" is null
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:190)
+at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:627)
+at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:624)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+at com.smstestpages.LoginPageTest.clearAndType(LoginPageTest.java:150)
+at com.smstestpages.LoginPageTest.validLogin(LoginPageTest.java:126)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
 at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
 at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
 at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
@@ -301,74 +360,25 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- validLogin -->
-        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.smstestpages.LoginPageTest@38102d01]" started-at="2026-01-24T00:26:16 IST" name="resetToLoginPage" finished-at="2026-01-24T00:26:16 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="initWait()[pri:0, instance:com.smstestpages.LoginPageTest@6aaceffd]" started-at="2026-01-24T01:52:29 IST" name="initWait" finished-at="2026-01-24T01:52:29 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- resetToLoginPage -->
-        <test-method signature="loginLogout_300Iterations()[pri:6, instance:com.smstestpages.LoginPageTest@38102d01]" started-at="2026-01-24T00:26:16 IST" name="loginLogout_300Iterations" finished-at="2026-01-24T00:26:16 IST" duration-ms="0" status="SKIP">
-          <exception class="java.lang.NullPointerException">
-            <message>
-              <![CDATA[Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
-at com.smstestpages.LoginPageTest.resetToLoginPage(LoginPageTest.java:189)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.NullPointerException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginLogout_300Iterations -->
-        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.smstestpages.LoginPageTest@38102d01]" started-at="2026-01-24T00:26:16 IST" name="resetToLoginPage" finished-at="2026-01-24T00:26:16 IST" duration-ms="0" status="SKIP">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- resetToLoginPage -->
+        </test-method> <!-- initWait -->
       </class> <!-- com.smstestpages.LoginPageTest -->
       <class name="com.smstestpages.LoginPageUITest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.smstestpages.LoginPageUITest@c86b9e3]" started-at="2026-01-24T00:26:03 IST" name="setup" finished-at="2026-01-24T00:26:07 IST" duration-ms="4365" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.smstestpages.LoginPageUITest@445b295b]" started-at="2026-01-24T01:52:17 IST" name="setup" finished-at="2026-01-24T01:52:20 IST" duration-ms="3018" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.smstestpages.LoginPageUITest@c86b9e3]" started-at="2026-01-24T00:26:07 IST" name="openLoginPage" finished-at="2026-01-24T00:26:07 IST" duration-ms="257" status="PASS">
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.smstestpages.LoginPageUITest@445b295b]" started-at="2026-01-24T01:52:20 IST" name="openLoginPage" finished-at="2026-01-24T01:52:20 IST" duration-ms="223" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openLoginPage -->
-        <test-method signature="testLoginPageUIOnMultipleResolutions()[pri:0, instance:com.smstestpages.LoginPageUITest@c86b9e3]" started-at="2026-01-24T00:26:07 IST" name="testLoginPageUIOnMultipleResolutions" finished-at="2026-01-24T00:26:16 IST" duration-ms="8672" status="PASS">
+        <test-method signature="testLoginPageUIOnMultipleResolutions()[pri:0, instance:com.smstestpages.LoginPageUITest@445b295b]" started-at="2026-01-24T01:52:20 IST" name="testLoginPageUIOnMultipleResolutions" finished-at="2026-01-24T01:52:29 IST" duration-ms="8889" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testLoginPageUIOnMultipleResolutions -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.smstestpages.LoginPageUITest@c86b9e3]" started-at="2026-01-24T00:26:16 IST" name="tearDown" finished-at="2026-01-24T00:26:17 IST" duration-ms="569" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.smstestpages.LoginPageUITest@445b295b]" started-at="2026-01-24T01:52:29 IST" name="tearDown" finished-at="2026-01-24T01:52:30 IST" duration-ms="585" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
